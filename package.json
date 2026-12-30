@@ -43,7 +43,7 @@
   "homepage": "https://github.com/fabasoad/sarif-to-slack#readme",
   "dependencies": {
     "@logtape/logtape": "~2.4.2",
-    "@slack/types": "~3.5.0",
+    "@slack/types": "~3.6.0",
     "@slack/webhook": "~8.1.0",
     "@types/sarif": "~2.1.7",
     "stacktrace-parser": "~0.1.11",
@@ -56,8 +56,8 @@
     "@types/node": "~26.6.6",
     "@vitest/coverage-v8": "~5.1.0",
     "tsup": "~9.0.0",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vitest": "~5.1.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.31.0"
 }

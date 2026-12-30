@@ -6,7 +6,7 @@ export default class Cell {
   }
 
   public setWidth(width: number): void {
-    this._width = width > this._width ? width : this._width;
+    this._width = Math.max(width, this._width);
   }
 
   public getWidth(): number {
