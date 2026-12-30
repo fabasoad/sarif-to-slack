@@ -6,7 +6,7 @@ on: # yamllint disable-line rule:truthy
     paths:
       - .github/workflows/unit-tests.yml
       - .tool-versions
-      - vitest.config.ts
+      - vitest.config.mts
       - package.json
       - src/**
       - tests/**
